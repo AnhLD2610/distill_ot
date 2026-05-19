@@ -1,0 +1,31 @@
+/home/anhld48/Working/my_dskd/dskd_ot_rationale/data/classification/test_trec.jsonl
+coarse_label (ClassLabel): Coarse class label. Possible values are:
+'ABBR' (0): Abbreviation.
+'ENTY' (1): Entity.
+'DESC' (2): Description and abstract concept.
+'HUM' (3): Human being.
+'LOC' (4): Location.
+'NUM' (5): Numeric value.
+
+với bộ trec có 5 nhãn như này 
+
+example: 
+{
+  'text': 'How did serfdom develop in and then leave Russia ?',
+  'coarse_label': 2,
+  'fine_label': 26
+}
+
+
+
+
+
+/home/anhld48/Working/my_dskd/dskd_ot_rationale/data/classification/test_agnews.jsonl
+
+example: 
+
+{"label": 3, "title": "EBay gets into rentals", "description": "EBay plans to buy the apartment and home rental service Rent.com for \\$415 million, adding to its already exhaustive breadth of offerings."}
+
+
+1: World 2: Sports 3: Business 4: Sci/Tech
+
